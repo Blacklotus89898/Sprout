@@ -1,6 +1,10 @@
 # Sprout 🌱
 
 [![CI](https://github.com/Blacklotus89898/Sprout/actions/workflows/ci.yaml/badge.svg)](https://github.com/Blacklotus89898/Sprout/actions/workflows/ci.yaml)
+[![release](https://img.shields.io/github/v/release/Blacklotus89898/Sprout)](https://github.com/Blacklotus89898/Sprout/releases)
+[![Go 1.25](https://img.shields.io/badge/go-1.25-00ADD8?logo=go)](go.mod)
+[![image](https://img.shields.io/badge/image-ghcr.io%2Fblacklotus89898%2Fsprout-2496ED?logo=docker)](https://github.com/Blacklotus89898/Sprout/pkgs/container/sprout)
+[![License: MIT](https://img.shields.io/badge/license-MIT-blue)](LICENSE)
 
 A language-learning platform for **Mandarin, Cantonese and Spanish**. You read real
 text, mine its words into cards, review them on a spaced-repetition schedule, and
@@ -80,6 +84,10 @@ SHA in Homelab `services/sprout/deployment.yaml`.
 ## Contributing
 
 Read [AGENTS.md](AGENTS.md) first — it is the guide for humans and coding agents alike: commands, layout, the rules that must not break, how to add a feature and how changes ship.
+
+## License
+
+Code: [MIT](LICENSE). Bundled dictionary data keeps its own license (below).
 
 ## Data credits
 
