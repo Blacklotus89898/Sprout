@@ -55,6 +55,7 @@ curl -X POST localhost:8080/api/tokenize -d '{"lang":"yue-Hant","text":"我哋�
 | `POST /api/read` | `{lang, text}` → tokens, each word with dictionary senses (reading, tones, definitions) |
 | `GET /api/features` | What this deployment can do (translation on/off, targets) |
 | `POST /api/translate` | `{lang, target, text}` → translation, tokens on both sides, dictionary word colors (Google; 30/min, cached) |
+| `POST /api/align` | `{lang, target, text, translation}` → word colors for a translation the browser made itself (no key, no rate limit) |
 | `GET /` | The reader (React app, embedded) |
 
 ## Layout
