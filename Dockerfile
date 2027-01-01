@@ -1,13 +1,13 @@
 # Three stages, one image (ADR 0001 §1): build the React reader, embed it in a
 # static Go binary (with CC-CEDICT, also embedded), and run on distroless :nonroot.
-FROM node:20-alpine AS web
+FROM node:26-alpine AS web
 WORKDIR /web
 COPY web/package.json web/package-lock.json ./
 RUN npm ci --no-audit --no-fund
 COPY web/ ./
 RUN npm run build
 
-FROM golang:1.25-alpine AS build
+FROM golang:1.27-alpine AS build
 WORKDIR /src
 COPY go.mod go.sum ./
 RUN go mod download
